@@ -1,6 +1,24 @@
 {
   "deno": [
     {
+      "version": "2.9.10",
+      "url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-aarch64-apple-darwin.zip",
+      "arch": "aarch64-darwin",
+      "sha256": "118bglg5ihh7biykj8vdk48bi1cbc5zqkzj57rp2sdz5lg1iq9fa"
+    },
+    {
+      "version": "2.9.10",
+      "url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-aarch64-unknown-linux-gnu.zip",
+      "arch": "aarch64-linux",
+      "sha256": "0b4fv4kybnhkwf6kgxk28aalbrnb150mhlfjg6dlx0y0z4wm3lqv"
+    },
+    {
+      "version": "2.9.10",
+      "url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-x86_64-unknown-linux-gnu.zip",
+      "arch": "x86_64-linux",
+      "sha256": "0qrbrc4jx24fckq931z9mh4273rrfsc6c90ws1b1rl20547krrlc"
+    },
+    {
       "version": "2.9.9",
       "url": "https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-apple-darwin.zip",
       "arch": "aarch64-darwin",
